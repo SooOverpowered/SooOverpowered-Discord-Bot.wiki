@@ -1,0 +1,1 @@
+Welcome to SooOverpowered Discord Bot wiki!
