@@ -1,6 +1,6 @@
-**[Home](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki)**
+#**[Home](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki)**
   
-**[Installation](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki/Installation)**
+#**[Installation](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki/Installation)**
   
   1. [**Prerequisites**](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki/Prerequisites)
     
