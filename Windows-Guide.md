@@ -1,4 +1,4 @@
-# Prerequisites
+# Prerequisites
 
 ---
 
@@ -22,8 +22,8 @@
 - A text editor, ie. [VSCode](https://code.visualstudio.com/) or [Atom](https://atom.io/) or [Sublime Text](https://www.sublimetext.com/)
   
 
-# Installing Requirements
+# Installing Requirements
 
 ---
 
-## Installing Python
+## Installing Python
