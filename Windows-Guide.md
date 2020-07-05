@@ -26,4 +26,4 @@
 
 ---
 
-### Installing Python
+**Installing Python**
