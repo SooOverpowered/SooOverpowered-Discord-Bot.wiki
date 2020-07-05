@@ -3,6 +3,6 @@
   
 # **Self Hosting**
   
-* [Prerequisites](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki/Prerequisites)**
+* [Prerequisites](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki/Prerequisites)
     
-* [Local Hosting](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki/Local-Hosting)**
+* [Local Hosting](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki/Local-Hosting)
