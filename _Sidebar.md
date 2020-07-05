@@ -1,4 +1,5 @@
-# **[Home](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki)**
+# **Introduction**
+* [Home](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki)
   
 # **[Installation](https://github.com/SooOverpowered/SooOverpowered-Discord-Bot/wiki/Installation)**
   
